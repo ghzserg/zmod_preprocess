@@ -238,7 +238,7 @@
 		"0x256"
 	],
 	"printable_height": "256",
-	"printer_agent": "",
+	"printer_agent": "moonraker",
 	"printer_extruder_id": [
 		"1",
 		"2",
