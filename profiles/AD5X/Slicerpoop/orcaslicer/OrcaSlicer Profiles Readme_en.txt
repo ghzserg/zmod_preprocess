@@ -1,3 +1,5 @@
+Use OrcaSlicer 2.5.0 or newer for the first-layer bounds in the file header.
+
 To add these profiles to OrcaSlicer:
 - You must first add the stock AD5X profiles in OrcaSlicer (you must add every
   nozzle size you wish to use).
