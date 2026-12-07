@@ -4,6 +4,8 @@ This profile pack is a direct port of the original settings from **Flash Studio*
 
 > ⚠️ **IMPORTANT:** To ensure the profiles import correctly and remain fully editable or removable, **do not pack them into a single ZIP archive**. Please import the files one by one using the slicer menu. This prevents the creation of locked Bundle presets.
 
+Use OrcaSlicer 2.5.0 or newer for the first-layer bounds in the file header.
+
 ### Step-by-step Import Guide:
 
 1. Download the profile files from the folders above (save them as individual `.json` files).
@@ -22,6 +24,8 @@ This profile pack is a direct port of the original settings from **Flash Studio*
 Этот набор профилей является точным переносом оригинальных настроек из **Flash Studio** в **OrcaSlicer** для обеспечения максимального качества печати.
 
 > ⚠️ **ВАЖНО:** Чтобы профили импортировались корректно и их можно было легко редактировать или удалять, **не упаковывайте их в один ZIP-архив**. Импортируйте файлы по очереди через меню слайсера. Это позволит избежать создания заблокированных пакетных пресетов (Bundle presets).
+
+Для записи границ первого слоя в заголовок файла используйте OrcaSlicer 2.5.0 или новее.
 
 ### Пошаговая инструкция по импорту:
 
