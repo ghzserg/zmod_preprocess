@@ -6,6 +6,10 @@ This profile pack is a direct port of the original settings from **Flash Studio*
 
 Use OrcaSlicer 2.5.0 or newer for the first-layer bounds in the file header.
 
+For standard printing with OrcaSlicer 2.5.3 or later, use [Z-Mod Printer Agent](https://github.com/ghzserg/zmod_orca) (0.1.9 or later). Its [Configure Z-Mod G-code action](https://wiki.zmod.link/OrcaSlicer/#automatic-g-code-setup) configures the selected user printer preset, including 3MF upload. Specialized printer, process and filament profiles remain available for manual import.
+
+The action does not import process or filament profiles.
+
 ### Step-by-step Import Guide:
 
 1. Download the profile files from the folders above (save them as individual `.json` files).
@@ -26,6 +30,10 @@ Use OrcaSlicer 2.5.0 or newer for the first-layer bounds in the file header.
 > ⚠️ **ВАЖНО:** Чтобы профили импортировались корректно и их можно было легко редактировать или удалять, **не упаковывайте их в один ZIP-архив**. Импортируйте файлы по очереди через меню слайсера. Это позволит избежать создания заблокированных пакетных пресетов (Bundle presets).
 
 Для записи границ первого слоя в заголовок файла используйте OrcaSlicer 2.5.0 или новее.
+
+Для обычной печати в OrcaSlicer 2.5.3 и новее можно использовать [Z-Mod Printer Agent](https://github.com/ghzserg/zmod_orca) (от 0.1.9). Функция [Configure Z-Mod G-code](https://wiki.zmod.link/ru/OrcaSlicer/#автоматическая-настройка-g-code) автоматически настраивает выбранный пользовательский профиль принтера, включая отправку 3MF. Специальные профили принтера, процесса и филамента по-прежнему можно импортировать вручную.
+
+Функция не импортирует профили процесса и филамента.
 
 ### Пошаговая инструкция по импорту:
 
