@@ -4,9 +4,9 @@
 > [!IMPORTANT]
 > **Этот скрипт препроцессинга больше не нужен**, если файлы отправляются на принтер в формате **3MF** из **OrcaSlicer 2.5.0 и новее**. MD5 обеспечивается форматом 3MF, а упрощение объектов для всех принтеров Flashforge уже встроено в OrcaSlicer. Скрипт нужен только при отправке обычного G-code или со старой версией слайсера.
 
-For standard printing with OrcaSlicer 2.5.3 or later, use [Z-Mod Printer Agent](https://github.com/ghzserg/zmod_orca) (0.1.9 or later). Its [Configure Z-Mod G-code action](https://wiki.zmod.link/OrcaSlicer/#automatic-g-code-setup) configures the selected user printer preset, including 3MF upload. Specialized printer, process and filament profiles remain available for manual import.
+For standard printing with OrcaSlicer 2.5.3 or later, use [Z-Mod Printer Agent](https://github.com/ghzserg/zmod_orca). Its [Configure Z-Mod G-code action](https://wiki.zmod.link/OrcaSlicer/#automatic-g-code-setup) configures the selected user printer preset, including 3MF upload. Specialized printer, process and filament profiles remain available for manual import.
 
-Для обычной печати в OrcaSlicer 2.5.3 и новее можно использовать [Z-Mod Printer Agent](https://github.com/ghzserg/zmod_orca) (от 0.1.9). Функция [Configure Z-Mod G-code](https://wiki.zmod.link/ru/OrcaSlicer/#автоматическая-настройка-g-code) автоматически настраивает выбранный пользовательский профиль принтера, включая отправку 3MF. Специальные профили принтера, процесса и филамента по-прежнему можно импортировать вручную.
+Для обычной печати в OrcaSlicer 2.5.3 и новее можно использовать [Z-Mod Printer Agent](https://github.com/ghzserg/zmod_orca). Функция [Configure Z-Mod G-code](https://wiki.zmod.link/ru/OrcaSlicer/#автоматическая-настройка-g-code) автоматически настраивает выбранный пользовательский профиль принтера, включая отправку 3MF. Специальные профили принтера, процесса и филамента по-прежнему можно импортировать вручную.
 
 # Preprocessing files in the slicer
 1. Select and download the file for your architecture and operating system:
